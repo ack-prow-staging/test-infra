@@ -27,7 +27,7 @@
             - org: aws-controllers-k8s
               repo: runtime
               base_ref: main
-            - org: aws-controllers-k8s
+            - org: ${TEST_INFRA_ORG}
               repo: ack-dev-skills
               base_ref: main
               env: ACK_DEV_SKILLS_DIR
